@@ -1,10 +1,12 @@
-- 👋 Hi, I’m @nzibukaemmanuel
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I'm Emmanuel Nzibuka
+Fresh graduate passionate about building clean, functional software  
+Based in Kigali, Rwanda  
 
-<!---
-nzibukaemmanuel/nzibukaemmanuel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# I'm interested in
+Frontend development (React, JavaScript, TypeScript)
+Full-stack web applications
+Enterprise UI/UX — dashboards, file systems, data tools
+
+# I'm looking to collaborate on
+Open source web projects
+Frontend or full-stack applications
