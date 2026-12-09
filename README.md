@@ -58,7 +58,7 @@ I'm interested in collaborating on:
 
 ## Let's Connect
 
-- **GitHub:** [Emmanuel Nzibuka](https://github.com/nzibukaemmanuel)
+- **GitHub:** [Nzibuka Emmanuel](https://github.com/nzibukaemmanuel)
 - **LinkedIn** [Nzibuka Emmanuel (https://www.linkedin.com/in/nzibuka-e1/)]
 - **Location:** Kigali, Rwanda
 
